@@ -131,6 +131,14 @@ An older smartphone was repurposed by installing Linux, allowing it to serve as 
 
 The smartphone-based approach reused existing hardware instead of adding a separate camera-computing payload. The current repository does not specify the smartphone model, Linux distribution, photogrammetry software, camera settings, image overlap, or reconstruction accuracy.
 
+**Photogrammetry output**
+
+<p align="center">
+  <img src="Images/Photogrametry_Map.png" alt="Photogrammetric top-down mosaic of the monitored water body" width="95%">
+</p>
+
+The uploaded result is a stitched, top-down visual composite showing the water surface and surrounding shoreline. It provides a visual record of the aerial imaging and photogrammetry stage. The image itself does not show a scale, coordinate reference system, ground-control points, or accuracy information, so it is presented as a visual reconstruction rather than a validated survey map.
+
 ## Repository contents
 
 ```text
@@ -138,6 +146,7 @@ UAV-assisted-IoT-based-water-body-health-analysis/
 ├── CAD/
 │   └── Probe.step
 ├── Documentation/
+│   ├── Documentation_PPT.pdf
 │   ├── README.md
 │   └── Project_Documentation.md
 ├── Images/
@@ -147,6 +156,7 @@ UAV-assisted-IoT-based-water-body-health-analysis/
 │   ├── Probe_Deployed_2.jpeg
 │   ├── Probe_Drop.mp4
 │   ├── Probe_Drop_Test.mp4
+│   ├── Photogrametry_Map.png
 │   ├── Probe_Side.png
 │   ├── Probe_Test_1.jpeg
 │   ├── Probe_Test_2.jpeg
@@ -159,9 +169,15 @@ UAV-assisted-IoT-based-water-body-health-analysis/
 
 See **[Documentation/Project_Documentation.md](Documentation/Project_Documentation.md)** for system design, sensor acquisition, RTC scheduling, EEPROM logging, power strategy, UAV integration, and photogrammetry workflow.
 
+
+
+## Project presentation
+
+The accompanying project presentation is available as a PDF export: [Documentation/Documentation_PPT.pdf](Documentation/Documentation_PPT.pdf).
+
 ## Current repository scope
 
-The repository contains the STEP model, CAD renders, circuit and prototype photographs, deployment photographs, and videos. It does not currently include the ESP32 firmware, sensor calibration data, EEPROM data format, solar power budget, wireless communication implementation, Linux smartphone setup, photogrammetry scripts, or adapted UAV companion-computer software.
+The repository contains the STEP model, CAD renders, circuit and prototype photographs, deployment photographs, deployment videos, the photogrammetry map image, and the accompanying presentation PDF. It does not currently include the ESP32 firmware, sensor calibration data, EEPROM data format, solar power budget, wireless communication implementation, Linux smartphone setup, photogrammetry scripts, or adapted UAV companion-computer software.
 
 ## Future development
 

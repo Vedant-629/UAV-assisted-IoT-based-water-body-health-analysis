@@ -243,7 +243,11 @@ For photogrammetric processing, a set of images with sufficient overlap and cons
 
 The captured images were used to create photogrammetric visual output of the water body. This provides a spatial visual record that complements the point measurements collected by the IoT probes.
 
-The exact photogrammetry software, Linux distribution, processing pipeline, point-cloud or mesh format, and reconstruction accuracy are not currently included in the repository.
+The repository now includes a photogrammetry image output. It appears as a stitched, top-down composite of the monitored water body and its surrounding shoreline. The image documents the visual-mapping stage and shows the coverage of the captured scene.
+
+![Photogrammetry map output](../Images/Photogrametry_Map.png)
+
+The image itself does not provide a scale bar, coordinate reference system, ground-control-point information, or reconstruction-error metrics. It should therefore be treated as a visual reconstruction result, not as a validated, survey-grade georeferenced map. The exact photogrammetry software, Linux distribution, processing settings, camera calibration, image overlap, point-cloud or mesh format, and reconstruction accuracy are not currently documented.
 
 ## 11. Field deployment and prototype media
 
@@ -268,6 +272,7 @@ UAV-assisted-IoT-based-water-body-health-analysis/
 ├── CAD/
 │   └── Probe.step
 ├── Documentation/
+│   ├── Documentation_PPT.pdf
 │   ├── README.md
 │   └── Project_Documentation.md
 ├── Images/
@@ -277,6 +282,7 @@ UAV-assisted-IoT-based-water-body-health-analysis/
 │   ├── Probe_Deployed_2.jpeg
 │   ├── Probe_Drop.mp4
 │   ├── Probe_Drop_Test.mp4
+│   ├── Photogrametry_Map.png
 │   ├── Probe_Side.png
 │   ├── Probe_Test_1.jpeg
 │   ├── Probe_Test_2.jpeg
@@ -285,7 +291,7 @@ UAV-assisted-IoT-based-water-body-health-analysis/
 └── README.md
 ```
 
-The repository currently contains the STEP CAD model, CAD preview renders, circuit and prototype photographs, deployment photographs, and videos. It does not include the ESP32 firmware, sensor calibration files, EEPROM record format, solar power budget, probe-to-UAV communication source, Linux smartphone setup, or photogrammetry project files.
+The repository currently contains the STEP CAD model, CAD preview renders, circuit and prototype photographs, deployment photographs, deployment videos, a photogrammetry map image, and a project-presentation PDF export. It does not include the ESP32 firmware, sensor calibration files, EEPROM record format, solar power budget, probe-to-UAV communication source, Linux smartphone setup, photogrammetry project files, or the original editable presentation source. The presentation is stored in the repository as a PDF export at [Documentation_PPT.pdf](Documentation_PPT.pdf).
 
 ## 13. Future development
 
